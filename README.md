@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Welcome!
 
-<!--
-**CPCoder/CPCoder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This is my personal GitHub account, primarily used for **private repositories, personal development, and internal projects**.
 
-Here are some ideas to get you started:
+## 🚀 Looking for my public projects?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+All my public software projects, open-source libraries, and official releases are published under my organization account:
+
+### 🏢 [SHWorX](https://github.com/SHWorX)
+
+This is the official home for my public development work, including:
+
+- **Open-source projects** – Tools, libraries, and software projects.
+- **Frameworks & libraries** – Reusable components and developer tools.
+- **Releases & updates** – Official versions, improvements, and maintenance.
+- **Documentation** – Technical documentation and project resources.
+
+If you're interested in my public work, contributions, or latest releases, please visit and follow the **[SHWorX organization](https://github.com/SHWorX)**.
+
+---
+
+<sub>Personal account for private development. Public projects and official releases: <a href="https://github.com/SHWorX">github.com/SHWorX</a>.</sub>
